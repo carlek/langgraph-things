@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "memory_agent (REPL)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "memory_agent",
+      "args": ["--user-id", "elrack"],
+      "cwd": "${workspaceFolder}/langgraph-memory-agent",
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "research_pipeline (REPL)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "research_pipeline",
+      "args": [ "The impact of large language models on software engineering",
+        "--max-analysts", "3",
+        "--output", "${workspaceFolder}/langgraph-researcher/LLM-SWE.md",
+        "--verbose"],
+      "cwd": "${workspaceFolder}/langgraph-researcher",
+      "console": "integratedTerminal"
+    }
+  ]
+}
