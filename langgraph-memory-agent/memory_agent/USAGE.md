@@ -3,8 +3,8 @@
 ## Layout
 
 ```
-your_project/
-├── configuration.py          # your existing file, unchanged
+langgraph-memory-agent/
+├── configuration.py          # configuration (see below)
 ├── langgraph.json            # if using Studio / `langgraph dev`
 ├── .env                      # ANTHROPIC_API_KEY, TAVILY_API_KEY, etc.
 └── memory_agent/             # the package
